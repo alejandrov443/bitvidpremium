@@ -1,0 +1,42 @@
+﻿@page
+@model BitVid11.Pages.MyImagesModel
+@{
+}
+<h2>My Images</h2>
+
+@if (!Model.Images.Any())
+{
+    <p>No videos found.</p>
+}
+else
+{
+    @foreach (var imagePath in Model.Images)
+    {
+        var fileName = System.IO.Path.GetFileNameWithoutExtension(imagePath);
+
+        <div class="image-item">
+            <p>@fileName</p>
+
+            <img src="@imagePath" alt="@fileName" class="generated-image" />
+        </div>
+    }
+}
+
+<style>
+    .generated-image {
+        width: 100%;
+        max-width: 800px;
+        height: auto;
+        border-radius: 10px;
+    }
+
+    .image-item {
+        margin-bottom: 20px;
+    }
+
+    @@media (max-width: 768px) {
+        .generated-image {
+            max-width: 100%;
+        }
+    }
+</style>

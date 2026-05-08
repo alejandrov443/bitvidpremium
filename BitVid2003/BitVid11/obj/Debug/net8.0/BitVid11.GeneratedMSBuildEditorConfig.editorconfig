@@ -1,0 +1,165 @@
+is_global = true
+build_property.TargetFramework = net8.0
+build_property.TargetPlatformMinVersion = 
+build_property.UsingMicrosoftNETSdkWeb = true
+build_property.ProjectTypeGuids = 
+build_property.InvariantGlobalization = 
+build_property.PlatformNeutralAssembly = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property.RootNamespace = BitVid11
+build_property.RootNamespace = BitVid11
+build_property.ProjectDir = C:\BitVidPremium18\BitVid2003\BitVid11\
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = 
+build_property.RazorLangVersion = 8.0
+build_property.SupportLocalizedComponentNames = 
+build_property.GenerateRazorMetadataSourceChecksumAttributes = 
+build_property.MSBuildProjectDirectory = C:\BitVidPremium18\BitVid2003\BitVid11
+build_property._RazorSourceGeneratorDebug = 
+build_property.EffectiveAnalysisLevelStyle = 8.0
+build_property.EnableCodeStyleSeverity = 
+
+[C:/BitVidPremium18/BitVid2003/BitVid11/Pages/Accounts/Login.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQWNjb3VudHNcTG9naW4uY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/BitVidPremium18/BitVid2003/BitVid11/Pages/Accounts/LoginFailed.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQWNjb3VudHNcTG9naW5GYWlsZWQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/BitVidPremium18/BitVid2003/BitVid11/Pages/Accounts/Logout.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQWNjb3VudHNcTG9nb3V0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/BitVidPremium18/BitVid2003/BitVid11/Pages/Accounts/Register.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQWNjb3VudHNcUmVnaXN0ZXIuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/BitVidPremium18/BitVid2003/BitVid11/Pages/Characters/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQ2hhcmFjdGVyc1xDcmVhdGUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/BitVidPremium18/BitVid2003/BitVid11/Pages/ChatAdmin/AdminTiles.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQ2hhdEFkbWluXEFkbWluVGlsZXMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/BitVidPremium18/BitVid2003/BitVid11/Pages/ChatAdmin/EditCharacter.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQ2hhdEFkbWluXEVkaXRDaGFyYWN0ZXIuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/BitVidPremium18/BitVid2003/BitVid11/Pages/Chat/Chat.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQ2hhdFxDaGF0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/BitVidPremium18/BitVid2003/BitVid11/Pages/Chat/Swipe.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQ2hhdFxTd2lwZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/BitVidPremium18/BitVid2003/BitVid11/Pages/Chat/Tiles.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQ2hhdFxUaWxlcy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/BitVidPremium18/BitVid2003/BitVid11/Pages/Error.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRXJyb3IuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/BitVidPremium18/BitVid2003/BitVid11/Pages/Generate.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcR2VuZXJhdGUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/BitVidPremium18/BitVid2003/BitVid11/Pages/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/BitVidPremium18/BitVid2003/BitVid11/Pages/MyImages.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcTXlJbWFnZXMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/BitVidPremium18/BitVid2003/BitVid11/Pages/MyVideos1.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcTXlWaWRlb3MxLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/BitVidPremium18/BitVid2003/BitVid11/Pages/Orders/MyOrders.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcT3JkZXJzXE15T3JkZXJzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/BitVidPremium18/BitVid2003/BitVid11/Pages/Orders/OrderDetails.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcT3JkZXJzXE9yZGVyRGV0YWlscy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/BitVidPremium18/BitVid2003/BitVid11/Pages/Privacy.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcUHJpdmFjeS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/BitVidPremium18/BitVid2003/BitVid11/Pages/Shared/_ValidationScriptsPartial.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcU2hhcmVkXF9WYWxpZGF0aW9uU2NyaXB0c1BhcnRpYWwuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/BitVidPremium18/BitVid2003/BitVid11/Pages/Store/AdminProducts.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcU3RvcmVcQWRtaW5Qcm9kdWN0cy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/BitVidPremium18/BitVid2003/BitVid11/Pages/Store/CharacterProducts.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcU3RvcmVcQ2hhcmFjdGVyUHJvZHVjdHMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/BitVidPremium18/BitVid2003/BitVid11/Pages/Store/Checkout.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcU3RvcmVcQ2hlY2tvdXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/BitVidPremium18/BitVid2003/BitVid11/Pages/Store/CreateProduct.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcU3RvcmVcQ3JlYXRlUHJvZHVjdC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/BitVidPremium18/BitVid2003/BitVid11/Pages/Store/EditProduct.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcU3RvcmVcRWRpdFByb2R1Y3QuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/BitVidPremium18/BitVid2003/BitVid11/Pages/Store/OrderSuccess.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcU3RvcmVcT3JkZXJTdWNjZXNzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/BitVidPremium18/BitVid2003/BitVid11/Pages/Store/ProductDetails.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcU3RvcmVcUHJvZHVjdERldGFpbHMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/BitVidPremium18/BitVid2003/BitVid11/Pages/Store/Shop.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcU3RvcmVcU2hvcC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/BitVidPremium18/BitVid2003/BitVid11/Pages/TierCheckout.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcVGllckNoZWNrb3V0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/BitVidPremium18/BitVid2003/BitVid11/Pages/Tiers.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcVGllcnMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/BitVidPremium18/BitVid2003/BitVid11/Pages/TierSuccess.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcVGllclN1Y2Nlc3MuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/BitVidPremium18/BitVid2003/BitVid11/Pages/TurboImage2.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcVHVyYm9JbWFnZTIuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/BitVidPremium18/BitVid2003/BitVid11/Pages/Upload1.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcVXBsb2FkMS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/BitVidPremium18/BitVid2003/BitVid11/Pages/_ViewImports.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcX1ZpZXdJbXBvcnRzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/BitVidPremium18/BitVid2003/BitVid11/Pages/_ViewStart.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcX1ZpZXdTdGFydC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/BitVidPremium18/BitVid2003/BitVid11/Pages/Shared/_Layout.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcU2hhcmVkXF9MYXlvdXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = b-hpo9rqhe01
+
+[C:/BitVidPremium18/BitVid2003/BitVid11/Pages/Shared/_Layout2.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcU2hhcmVkXF9MYXlvdXQyLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = b-nn1lsfor2j
